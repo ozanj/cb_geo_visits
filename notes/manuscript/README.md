@@ -1,5 +1,9 @@
 # High-school-visits manuscript: revision workspace
 
+## Current restart — December 2, 2026
+
+Use the December 2 proposed cut plan at the top of REVISION_PLAN.md. AJS is the probable first submission, Social Forces next. Aim for one 10,000-word article. The author is reviewing which tasks the literature review and theory/case/RQs can give up. Introduction changes are deferred. The earlier restart entries below are historical.
+
 Updated: November 19, 2026.
 
 These notes support sustained revision of the **College Board Geomarkets and high-school recruiting visits** manuscript. They are designed to live at `cb_geo_visits/notes/manuscript/` and to remain useful across work sessions and coauthor review.

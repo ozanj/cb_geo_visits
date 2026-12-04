@@ -1,5 +1,9 @@
 # Author decisions and working strategy
 
+## December 2, 2026 — submission sequence and length
+
+The author now considers AJS the probable first submission and Social Forces the next venue. The first submission choice is tentative. Prepare a single manuscript of about 10,000 words with a front end of about 4,000. Plan cuts in the literature review and the theory/case/RQ subsections. Defer introduction revisions. Section allocations and proposed deletions in the revision plan await author review.
+
 Only explicit author choices are labeled **author decision**. Recommendations remain proposals until accepted. This log concerns the visits manuscript.
 
 ## November 6, 2026 — End-of-day snapshot and incomplete classification editing
