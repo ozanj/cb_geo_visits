@@ -1,6 +1,10 @@
 # High-school-visits manuscript: revision workspace
 
-## Current restart — December 2, 2026
+## Current restart — December 5, 2026
+
+Resume with the [introduction checkpoint](REVISION_PLAN.md#introduction-checkpoint--december-5-2026). Fix the wording of RQ3 in P4, then edit the findings in P5 and the contribution in P6. The live manuscript preserves the previous introduction in comments.
+
+## Earlier restart — December 2, 2026
 
 Use the December 2 proposed cut plan at the top of REVISION_PLAN.md. AJS is the probable first submission, Social Forces next. Aim for one 10,000-word article. The author is reviewing which tasks the literature review and theory/case/RQs can give up. Introduction changes are deferred. The earlier restart entries below are historical.
 
